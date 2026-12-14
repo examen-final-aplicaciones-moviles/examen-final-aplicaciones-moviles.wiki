@@ -152,3 +152,7 @@ Además se verificó que los tests existentes (`ContactoViewModelTest`, `Contact
 3. Llamar al repositorio y verificar el resultado con `assertTrue` / `assertFalse` / `assertEquals`.
 4. Registrar el ID en la planilla de casos de prueba (columna **"Herramienta e ID del test"**), por ejemplo:
    `MockWebServer + JUnit – AUT-UNIT-06 (ContactoRepositoryTest.enviarMensajeContacto_respuesta400_devuelveFalse)`
+<img width="1875"  alt="junit-test-unitario-contacto-repository" src="https://github.com/user-attachments/assets/a61e6403-1e11-4750-b4b4-1a4bcd260b6e" />
+<img width="1874"  alt="junit-test-unitario-contacto-view" src="https://github.com/user-attachments/assets/ca67932b-72c3-4cf2-a85b-34df464fd1f2" />
+<img width="1889"  alt="junit-test-unitario-contacto-validator" src="https://github.com/user-attachments/assets/dbd7056a-c688-4077-b1d9-24df4477ae08" />
+
