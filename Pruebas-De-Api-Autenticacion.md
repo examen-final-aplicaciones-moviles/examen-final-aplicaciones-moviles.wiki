@@ -19,3 +19,10 @@
 * **Revisión sugerida:** Confirmar en el backend que esté habilitada la rotación y la invalidación/lista negra de `refresh` tokens anteriores al refrescar.
 
 
+<img width="1389"  alt="B7-400-postman" src="https://github.com/user-attachments/assets/f54dc3fd-2e45-4d0c-be66-5ab8e11c7417" />
+<img width="1267" height="646" alt="B7-429-postman" src="https://github.com/user-attachments/assets/ff929b92-939c-46c0-b65d-5847da86cf64" />
+<img width="1389" height="643" alt="B7-400-postman" src="https://github.com/user-attachments/assets/e655e834-22af-4fb5-bc1d-cb7e1c09eb01" />
+<img width="355" height="780" alt="B7-429-aplicacion" src="https://github.com/user-attachments/assets/fc5ef08a-e6c2-4a08-8dad-bf0fe71d449e" />
+<img width="364" height="794" alt="B7-401" src="https://github.com/user-attachments/assets/4365179e-5671-4421-82d9-52fbd912ce2e" />
+<img width="1361" height="559" alt="B7-429" src="https://github.com/user-attachments/assets/b452cc36-832f-4a1e-81e1-a503c41f2f1e" />
+<img width="1480" height="623" alt="B7-demasiados-intentos" src="https://github.com/user-attachments/assets/a1149e2c-6a89-4382-a369-93df59e5dfca" />
