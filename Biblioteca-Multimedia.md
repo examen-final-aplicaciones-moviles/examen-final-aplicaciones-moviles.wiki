@@ -1,4 +1,4 @@
-## Biblioteca Multimedia para cargar Aplicación
+## Biblioteca Multimedia con información para cargar Aplicación
 
 ### Tala fruto
 
