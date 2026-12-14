@@ -15,9 +15,10 @@
 3. **Validación:** Se comprueba que el contenedor del perfil (`tvNombrePerfil`) esté presente y que el nombre de usuario sea visible en la interfaz[cite: 1, 2].
 
 ---
+<img width="1346"  alt="appium-profile-test" src="https://github.com/user-attachments/assets/77837b1c-04b1-4674-ba03-a0fa99e7d125" />
 
 ## Estado y Observaciones de Entorno
 * **Script de Código:** Desarrollado e integrado formalmente en Java dentro de la suite de pruebas del proyecto[cite: 1, 2].
 * **Ejecución Local:** Verificado y validado satisfactoriamente el funcionamiento mediante flujo funcional manual en dispositivo físico Samsung Galaxy A14[cite: 1, 2].
-<img width="200" alt="perfil-test-01" src="https://github.com/user-attachments/assets/66ee93eb-3d83-4653-8a52-9c5161064a57" />
-<img width="800"  alt="perfil-test-02" src="https://github.com/user-attachments/assets/13bee436-e4f9-4a49-a776-53e653bda11a" />
+
+<img width="1346"  alt="appium-edit-profile-test" src="https://github.com/user-attachments/assets/c97af0a5-a6ce-49e5-8e5d-a0dd6ace02b8" />
