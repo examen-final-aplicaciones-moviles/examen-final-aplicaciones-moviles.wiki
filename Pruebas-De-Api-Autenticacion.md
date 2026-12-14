@@ -26,4 +26,9 @@
 <img width="364"  alt="B7-401" src="https://github.com/user-attachments/assets/4365179e-5671-4421-82d9-52fbd912ce2e" />
 <img width="1361"  alt="B7-429" src="https://github.com/user-attachments/assets/b452cc36-832f-4a1e-81e1-a503c41f2f1e" />
 <img width="1480"  alt="B7-demasiados-intentos" src="https://github.com/user-attachments/assets/a1149e2c-6a89-4382-a369-93df59e5dfca" />
-<img width="1045" height="575" alt="newman-testing-apis" src="https://github.com/user-attachments/assets/cbdfb874-c731-4993-91e7-ee792b3031b9" />
+<img width="1045"  alt="newman-testing-apis" src="https://github.com/user-attachments/assets/cbdfb874-c731-4993-91e7-ee792b3031b9" />
+
+<img width="702"  alt="newman-testing-apis-0" src="https://github.com/user-attachments/assets/e934f1de-9d43-4eeb-9531-9c75a041299a" />
+<img width="1474"  alt="security_log" src="https://github.com/user-attachments/assets/608753b3-f1b6-4e32-b764-fe26e712ceb9" />
+
+
