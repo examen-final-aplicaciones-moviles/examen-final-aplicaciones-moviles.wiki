@@ -22,4 +22,8 @@
     * [Pruebas E2E de Ingreso con Appium](Pruebas-automatizadas-con-Appium-(Ingreso))
     * [Pruebas E2E de Vista de Perfil](Pruebas-automatizadas-con-Appium-(Perfil))
 
+* **Biblioteca Multimedia**
+ *[Biblioteca Multimedia](https://github.com/examen-final-aplicaciones-moviles/examen-final-aplicaciones-moviles/wiki/Biblioteca-Multimedia)
+
+
 
