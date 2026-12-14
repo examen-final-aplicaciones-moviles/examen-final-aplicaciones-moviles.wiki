@@ -14,4 +14,7 @@
 
 ### Estado y Observaciones de Entorno
 * **Script de Código:** Integrado en la suite de pruebas automatizadas con Appium en Java.
-* **Ejecución y Entorno:** Respaldado con las capturas `appium-start-server`, `appium-register-test` y `appium-register-test-2`, sujeto a las condiciones del entorno de prueba en dispositivo físico.
+* **Ejecución y Entorno:** Respaldado con las capturas `appium-start-server`, `appium-register-test` y `appium-register-test-2`, sujeto a las condiciones del entorno de prueba en di
+<img width="783"  alt="appium-register-test-2" src="https://github.com/user-attachments/assets/9f2e3601-4db5-4876-8c43-1ca05903e603" />
+spositivo físico.
+<img width="1851"  alt="appium-register-test" src="https://github.com/user-attachments/assets/f3ae85ea-ac31-4714-bd96-bda619f31b89" />
