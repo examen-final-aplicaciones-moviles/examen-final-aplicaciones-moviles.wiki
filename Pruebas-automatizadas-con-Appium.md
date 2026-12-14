@@ -34,6 +34,8 @@ En el módulo de Registro, las pruebas automatizadas cubren el flujo completo de
 | **Integración (Backend)** | Red local (Backend Django Activo) | Verifica que al hacer clic en registrar, la App se comunique realmente con Django, procese la petición y devuelva un código HTTP 201 provocando la redirección visual. |
 
 ---
+<img width="786"  alt="appium-start-server" src="https://github.com/user-attachments/assets/9df4f727-2bb5-443b-a8ec-6e1336bff864" />
+
 
 ## 3. Pruebas implementadas
 
@@ -42,7 +44,9 @@ En el módulo de Registro, las pruebas automatizadas cubren el flujo completo de
 
 | ID Automatización | Método de Test | Caso / Acción simulada | Verificación y Criterio de Éxito |
 | :--- | :--- | :--- | :--- |
-| **REG-AUTO-01** | `registroDocente_flujoCompleto_redireccionaLogin` | Ingreso de datos válidos (nombre, email, pass > 8 caracteres), selección de Términos (RGPD) y clic en Registrar. | El backend responde 201 Created. La app muestra el Toast de éxito y el driver de Appium detecta la visibilidad del botón de Login en la nueva pantalla. |
+| **REG-AUTO-01** | `registroDocente_flujoCompleto_redireccionaLogin` | Ingreso de datos válidos (nombre, email, pass > 8 caracteres), selección de Términos (RGPD) y clic en Registrar. | El backend responde 201 Created. La app muestra el Toast de éxito y el driver de Appium detecta la visibilidad del botón de Login en la nueva panta
+<img width="1317"  alt="appium-login-test" src="https://github.com/user-attachments/assets/c1fad6ca-7be6-41c6-a067-882960848e25" />
+lla. |
 
 ---
 
