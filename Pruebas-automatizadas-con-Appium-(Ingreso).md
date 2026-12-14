@@ -15,3 +15,4 @@
 ### Estado y Observaciones de Entorno
 * **Script de Código:** Integrado en la suite de pruebas automatizadas con Appium en Java.
 * **Ejecución y Entorno:** Respaldado con las capturas `appium-start-server` y `appium-ingreso-test` (recordando que en el dispositivo físico `Samsung SM-A035M` puede presentarse el fallo de Keystore `Error::Km(-30)` al operar con `EncryptedSharedPreferences`).
+<img width="1861"  alt="appium-ingreso-test" src="https://github.com/user-attachments/assets/998875ff-72f8-4d43-b028-6a802fe631cd" />
