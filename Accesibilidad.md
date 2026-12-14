@@ -25,6 +25,8 @@ Este documento detalla las auditorías, herramientas de validación utilizadas y
   * *Resultado:* Auditado bajo estándares WCAG 2.2 AA, asegurando que ningún elemento transmita información únicamente mediante el uso de color.
 
 ---
+<img width="353" height="725" alt="accessiblity-scanner-main" src="https://github.com/user-attachments/assets/032d047b-3c9d-4878-8a39-029a8e5b393d" />
+
 
 ## 2. Issues y Reportes de Accesibilidad en el Repositorio
 
@@ -33,10 +35,16 @@ Para el seguimiento y resolución de incidencias vinculadas a la experiencia de 
 * **[Bug] BUG-TC-ACC-02: Elementos táctiles incumplen el área mínima de 48x48dp en gestión de usuarios y fichas**
   * *Descripción:* Reporte generado tras la auditoría con *Accessibility Scanner* donde se identificaron botones e inputs con menos de 48dp de altura.
   * *Solución aplicada:* Modificación de layouts XML (`activity_gestion_usuarios_admin.xml`, `item_usuario_gestion.xml` y `activity_abm_fichas.xml`) y cierre mediante el **[Pull Request #55](https://github.com/1Adevelopers/FlorAppMovil/pull/55)**.
+<img width="391"  alt="CP-33-galeria" src="https://github.com/user-attachments/assets/16417362-09bc-4ebc-973b-25cc86ebc4b6" />
+
 
 * **[Bug] TC-ING-06: El botón 'Ingresar como invitado' desaparece al rotar la pantalla (Landscape)**
   * *Descripción:* Incidencia crítica de usabilidad en dispositivos compactos o al rotar la pantalla a formato horizontal, donde el contenido desbordaba el área visible sin permitir scroll.
-  * *Solución aplicada:* Incorporación de contenedores `<ScrollView>` con `android:fillViewport="true"` en `activity_ingreso.xml`, `activity_login.xml` y `activity_contacto.xml`, cerrado en el **[Pull Request #55](https://github.com/1Adevelopers/FlorAppMovil/pull/55)**.
+  * *Solución aplicada:* Incorporaci
+<img width="389" height="783" alt="CP-33-contacto" src="https://github.com/user-attachments/assets/050432d1-760f-48ca-b8e3-5b02a8ec95e9" />
+ón de contenedores `<ScrollView>` con `android:fillViewport="true"` en `activity_ingreso.xml`, `activity_login.xml` y `activity_contacto.xml`, cerrado en 
+<img width="372"  alt="CP-33-perfil" src="https://github.com/user-attachments/assets/5785a0c1-2950-4f99-b3ff-b45f4cb0ae7e" />
+el **[Pull Request #55](https://github.com/1Adevelopers/FlorAppMovil/pull/55)**.
 
 ---
 
